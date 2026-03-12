@@ -1,0 +1,20 @@
+[
+  {
+    "name": "test_cookie",
+    "value": "hello_world",
+    "path": "/",
+    "domain": "httpbin.org",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "None"
+  },
+  {
+    "name": "user_session",
+    "value": "abc123",
+    "path": "/",
+    "domain": "httpbin.org",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "None"
+  }
+]
